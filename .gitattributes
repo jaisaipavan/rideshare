@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Sample overrides for specific files
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Treat binary files
+*.jpg binary
+*.png binary
+*.gif binary
